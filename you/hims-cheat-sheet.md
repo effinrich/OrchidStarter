@@ -8,8 +8,8 @@ Org-wide frontend architecture leadership: set the architectural vision for cust
 "I build and scale the design systems, shared infrastructure, and developer tooling that let a whole org ship fast, consistent, high-quality UI — and I set the architecture and standards that keep it holding up as the org grows."
 
 ## Signature stories
-1. **Redesign design system + governance.** 50+ component system (Storybook + Chromatic) across a 10–15 eng org, 30% dev-time cut, visual-regression governance, onboarding method (backend → prod React in a month), IC→Director staying hands-on. → design systems at scale + standards + mentorship.
-2. **ForgeKit — DX as a product.** Open-source CLI + MCP suite, 5,700+ installs, standardizes design-to-code scaffolding and conventions. → developer experience, tooling, architecture.
+1. **Redesign design system + governance.** 74-component system (Storybook + Chromatic) across a 10–15 eng org, 30% dev-time cut, visual-regression governance, onboarding method (backend → prod React in a month), IC→Director staying hands-on. → design systems at scale + standards + mentorship.
+2. **ForgeKit — DX as a product.** Open-source CLI + MCP suite, 12,700+ npm downloads, standardizes design-to-code scaffolding and conventions. → developer experience, tooling, architecture.
 3. **Emscripten browser CV (NARS).** Compiled OpenCV→JS via Emscripten for real-time in-browser CV. → deep UI-performance credibility.
 4. **Monorepo architecture (Pineapple / PHC).** Nx monorepos + shared libraries across 8+ apps, 30+ shared libs. → shared frontend infrastructure across teams.
 
