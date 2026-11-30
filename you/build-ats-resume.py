@@ -7,30 +7,26 @@ ATS rules: single column, black, Arial, dates on own line, no tables/color. (see
 import zipfile, html, os
 def esc(t): return html.escape(t, quote=False)
 
-NAME="RICH TILLMAN"; TITLE="Principal Frontend Engineer"
+NAME="Rich Tillman"; TITLE="Principal Frontend Engineer"
 CONTACT="Elizabethton, TN | 843-834-0041 | richtillman@pm.me | linkedin.com/in/effinrich | github.com/effinrich | richtillman.xyz"
 SUMMARY=("Principal Frontend Engineer with 15 years building production UI systems, specializing in React/TypeScript design "
  "systems and Storybook-driven development. Creator of ForgeKit, an open-source CLI + MCP server suite bridging Figma to "
- "React (5,700+ npm installs). IC to Engineering Director across five 0-to-1 startups. Ships products end-to-end, "
+ "React (12,700+ npm downloads). IC to Engineering Director across five 0-to-1 startups. Ships products end-to-end, "
  "frontend-deep and self-sufficient across the stack. Seeking Principal / Senior Frontend, Product Engineer, and "
  "design-systems / developer-tooling roles.")
 JOBS=[
- ("Frontend Engineer, AI Evaluation & Red-Teaming (Contract)","Handshake","Jun 2026 - Jul 2026",None,[
-   "Assessed real-world code quality and red-teamed AI models on frontend/React engineering tasks, authoring adversarial cases to break model outputs and surface failure modes."]),
- ("Frontend Engineer, AI Model Evaluation (Contract)","micro1","Apr 2026 - May 2026",None,[
-   "Ranked and scored AI model outputs against evaluation rubrics on React/TypeScript coding tasks, with adversarial testing to expose model weaknesses."]),
- ("Frontend Engineer, AI Model Evaluation (Contract)","Mercor","Feb 2026 - Mar 2026",None,[
-   "Evaluated and ranked AI model outputs against scoring rubrics on advanced frontend/React tasks; probed models with adversarial cases to surface failure modes."]),
- ("Staff Frontend Engineer & Tech Lead to Engineering Director","Redesign Health","Jul 2022 - May 2024",None,[
+ ("Consultant, AI Model Evaluation & Red-Teaming","Independent contract","Nov 2025 - Present",None,[
+   "Evaluated, ranked, and red-teamed frontier AI model output against React and TypeScript rubrics across three contract engagements for confidential clients, authoring adversarial cases to expose model failure modes."]),
+ ("Staff Frontend Engineer & Tech Lead to Engineering Director","Redesign Health","Jul 2022 - Apr 2024",None,[
    "Promoted twice to Engineering Director; led delivery across three cross-functional teams (15+ members) while staying hands-on as a frontend architecture SME.",
-   "Spearheaded a React design system of 50+ reusable components (Storybook + Chromatic) adopted across teams: 30% dev-time reduction across a 10-15 engineer org.",
+   "Spearheaded a React design system of 74 reusable components (Storybook + Chromatic) adopted across teams: 30% dev-time reduction across a 10-15 engineer org.",
    "Engineered 20+ data-visualization components with custom hooks and Zustand: 40% rendering-overhead reduction on large datasets; established a Chromatic visual-regression workflow.",
    "Built an onboarding methodology that trained backend engineers to production-level React in one month."]),
  ("Senior Frontend Engineer & Tech Lead","Pineapple Corporation","Jan 2022 - Jul 2022",None,[
    "Architected an Nx monorepo with shared libraries across 8+ applications (35% version-control efficiency gain); Storybook + Chromatic workflow for 60+ components; standardized state with Redux Toolkit.",
    "Built cross-platform architecture with Expo, Nx, and React Native (25% mobile performance gain for 100K+ users)."]),
  ("Founding Frontend Engineer","PHC Global","Jul 2021 - Jan 2022",None,[
-   "Set the foundational frontend architecture for a B2B fintech dashboard: Nx monorepo with 30+ shared libraries and gRPC middleware (40% developer-experience improvement); lifted NPS-measured satisfaction 35%; cut infrastructure costs 30% via GCP, gRPC, and Kubernetes."]),
+   "Set the foundational frontend architecture for a healthtech platform: Nx monorepo with 30+ shared libraries and gRPC middleware (40% developer-experience improvement); lifted NPS-measured satisfaction 35%; cut infrastructure costs 30% via GCP, gRPC, and Kubernetes."]),
  ("Lead Frontend Engineer","Freebird","Sep 2016 - Jan 2021",None,[
    "Built one of the earliest production React UI libraries on Storybook: a 200-component design system spanning B2B, B2C, and React Native, eliminating the need for separate iOS and Android teams.",
    "Served as design-engineering liaison across client, sales, and marketing; shipped B2B/B2C and internal dashboards (React, NestJS, D3.js) and a React Native app with real-time data views."]),
@@ -39,8 +35,8 @@ JOBS=[
    "Shipped the NARS virtual try-on web app (~$400K/month revenue lift) backed by a real-time CMS on Firebase Realtime Database; owned the full lifecycle end-to-end."]),
 ]
 PROJECTS=[
- ("ForgeKit - independent open-source developer-tooling venture (2024 - 2026)",
-  "Open-source CLI + MCP server suite bridging Figma to React to Storybook for design-system teams. 5,700+ npm installs with active production adoption. forgekit.cloud, github.com/effinrich, npmjs.com."),
+ ("ForgeKit - independent open-source developer-tooling venture (Jun 2024 - Present)",
+  "Open-source CLI + MCP server suite bridging Figma to React to Storybook for design-system teams. 12,700+ npm downloads with active production adoption. forgekit.cloud, github.com/effinrich, npmjs.com."),
  ("ForgeKit Core CLI (forgekit.cloud)",
   "TypeScript CLI scaffolding production-ready Nx monorepos with React 18, Storybook 10+, Vitest, Playwright, and GitHub Actions CI/CD; targets Chakra UI, shadcn/ui, and Tamagui across web and universal React Native. Used recursively to scaffold ForgeKit itself."),
  ("ForgeKit Figma MCP (npmjs.com)",
