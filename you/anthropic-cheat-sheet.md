@@ -2,17 +2,17 @@
 Staff Software Engineer, People Products · $320–405K · Remote-friendly (travel)
 
 ## Why people products (the mission screen — your authentic answer)
-"I've been the hiring manager this team builds for. At Redesign I was handed Greenhouse to hire two frontend engineers and ended up rewriting the JD and the tech assessment myself — because getting evaluation right is the whole game. Pair that with the onboarding methodology I built (backend engineers → production React in a month) and the AI-eval rubrics I designed at Mercor, and the through-line is clear: I care about how you identify, assess, and ramp talent. Doing that at Anthropic, with Claude in the loop, is the frontier."
+"I've been the hiring manager this team builds for. At Redesign I was handed Greenhouse to hire two frontend engineers and ended up rewriting the JD and the tech assessment myself — because getting evaluation right is the whole game. Pair that with the onboarding methodology I built (backend engineers → production React in a month) and the AI-eval rubrics I designed for frontier AI labs, and the through-line is clear: I care about how you identify, assess, and ramp talent. Doing that at Anthropic, with Claude in the loop, is the frontier."
 
 ## The evaluation through-line (your unique angle — lead with it)
-Evaluating humans (edited Redesign's coding assessment) + evaluating AI (Mercor scoring rubrics) + ramping talent (onboarding method). You've circled "how do you measure who's good" from three sides. That IS this team's mission.
+Evaluating humans (edited Redesign's coding assessment) + evaluating AI (scoring rubrics for frontier AI labs) + ramping talent (onboarding method). You've circled "how do you measure who's good" from three sides. That IS this team's mission.
 
 ## Fullstack framing (confident, respectful)
 "I ship end-to-end — stand up the backend, go deep on the frontend where products iterate. AI lets me cover more of the stack myself, so I stay self-sufficient without a specialist to unblock me."
 NEVER say "backend's the easy part." Confidence about your reach, respect for the craft.
 
 ## MCP / AI-native (your differentiator at THIS company)
-- You author MCP servers (ForgeKit) — at the company that created MCP. 5,700+ installs, built solo.
+- You author MCP servers (ForgeKit) — at the company that created MCP. 12,700+ npm downloads, built solo.
 - Daily Claude Code / Cursor; you build agent-facing tooling, not just consume it.
 
 ## Their questions → your move
