@@ -11,7 +11,7 @@ Web tools/UIs for GM's AV mapping systems — visualizing map data & pipeline he
 1. **Browser CV via Emscripten (NARS).** Compiled OpenCV to JS with Emscripten for real-time in-browser lipstick try-on over getUserMedia — client-side CV ~2014, before WASM was normal. Prep: why transpile vs. reimplement, asm.js perf tradeoffs. → rendering performance + computer vision.
 2. **Rideshare real-time maps (Freebird).** Interactive maps tracking riders live + validating destinations — a real-time geospatial view of moving entities. Closest thing to AV mapping. → map rendering + real-time + geospatial.
 3. **Mapbox COVID hotspot maps.** Thermal-style heat maps of COVID zones on Mapbox GL — geospatial data into a clear visualization. → Mapbox GL, geospatial data viz.
-4. **Redesign design system + leadership.** 50+ components, 30% dev-time cut, 40% render-overhead cut on large datasets, IC→Director, architecture SME. → leadership/mentoring/SME + performance.
+4. **Redesign design system + leadership.** 74 components, 30% dev-time cut, 40% render-overhead cut on large datasets, IC→Director, architecture SME. → leadership/mentoring/SME + performance.
 
 ## Fullstack framing (confident, respectful)
 "I ship end-to-end — stand up the backend, go deep on the frontend where the tools live and iterate. Self-sufficient across the stack." NEVER "backend's the easy part."
